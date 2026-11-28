@@ -1,10 +1,10 @@
 <h1 align="center">Config app in Windows 10</h1>
 
-## Auto scripts install (author: gemini)
-* ***Input this scipt in window powershell***
-    ```shell
-    Set-ExecutionPolicy RemoteSigned -Scope CurrentUser -Force; Invoke-WebRequest -Uri "https://raw.githubusercontent.com/ledangquangdangquang/A_Setting_File/refs/heads/main/autoInstall.ps1" -OutFile "$env:USERPROFILE\Downloads\autoInstall.ps1"; Unblock-File "$env:USERPROFILE\Downloads\autoInstall.ps1"; & "$env:USERPROFILE\Downloads\autoInstall.ps1"
-    ```
+## Auto install
+Open PowerShell and run:
+```powershell
+iex "& { $(irm https://raw.githubusercontent.com/ledangquangdangquang/A_Setting_File/main/autoInstall.ps1) }"
+```
 
 ## There are all apps:
 - Helium: browser
