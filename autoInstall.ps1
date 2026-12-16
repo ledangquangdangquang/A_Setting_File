@@ -24,6 +24,7 @@ $Deploy    = [ordered]@{                       # repo path -> destination folder
     'starship\starship.toml'            = $ConfigDir
     'nvim'                              = $env:LOCALAPPDATA
     'alacritty'                         = $env:APPDATA
+    'rustyfiles'                        = $env:APPDATA
 }
 
 # --- Helpers ---

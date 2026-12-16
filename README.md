@@ -9,6 +9,7 @@ iex "& { $(irm https://raw.githubusercontent.com/ledangquangdangquang/A_Setting_
 ## There are all apps:
 - Helium: browser
 - Alacritty terminal
+- RustyFiles: file manager + dock (settings in `%APPDATA%\rustyfiles`)
 - catppify: catppuccin filter image
 - cattime: pomodoro timer
 - AIMP: music player

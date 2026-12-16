@@ -1,0 +1,192 @@
+accent_color = "#8764B8"
+address_commands = true
+animations = "system"
+auto_update = true
+backdrop = "mica"
+background_opacity = 0.20000000298023224
+beta_updates = false
+browse_archives = true
+calculate_folder_sizes = false
+catch_explorer_windows = true
+confirm_delete = "permanentonly"
+copy_speed_limit = 0
+copy_verify = "off"
+date_format = "application"
+decimal_sizes = false
+default_group = "none"
+default_sort = "Name"
+default_sort_desc = false
+default_view = "adaptive"
+desktop_copy_windows = false
+desktop_corner_radius = 8
+desktop_icon_control_panel = "follow"
+desktop_icon_network = "follow"
+desktop_icon_recycle_bin = "follow"
+desktop_icon_this_pc = "follow"
+desktop_icon_user_files = "follow"
+desktop_live_wallpaper = false
+desktop_show_icons = "hide"
+directlook_enabled = true
+dock_adaptive_tone = true
+dock_all_monitors = true
+dock_app_menu = true
+dock_apps_left = false
+dock_apps_where = "all"
+dock_autohide = true
+dock_autohide_slide = false
+dock_autohide_windows = false
+dock_backdrop_always = false
+dock_cc_hidden = []
+dock_corner_radius = 16
+dock_enabled = true
+dock_gap_menu = true
+dock_hover_previews = true
+dock_labels = false
+dock_magnify = "subtle"
+dock_maximized_backdrop = "off"
+dock_minimize_flight = false
+dock_one_switch = true
+dock_opaque = true
+dock_own_calendar = true
+dock_own_control_centre = true
+dock_own_notifications = true
+dock_own_start = true
+dock_performance = true
+dock_pins_left = false
+dock_position = "bottom"
+dock_reserve = true
+dock_scroll_volume = true
+dock_show_desktop = false
+dock_side_tall = false
+dock_size = 0.7
+dock_start_grow = true
+dock_start_recommended = true
+dock_status_hidden = ["security"]
+dock_status_order = []
+dock_thin_when_maximized = true
+dock_tray_compact = false
+dock_tray_two_rows = true
+dock_weather_city = ""
+dock_weather_location = false
+double_click_up = true
+dual_pane_new_tabs = false
+dual_pane_vertical = true
+fast_file_ops = true
+files_first = false
+focus_new_tab = false
+folder_size_on_disk = false
+folders_first = true
+hg_freeze_behind = false
+hg_frost = 52
+hg_refraction = 67
+hg_saturation = 62
+hg_surface = 50
+hg_tint = 50
+hidden_drives = []
+home_hidden = []
+ide_button = "gitrepos"
+ide_path = ""
+index_excluded = []
+language = "system"
+name_index = true
+notify_long_ops = true
+open_after_extract = false
+open_folders_in_new_tab = false
+open_rules = []
+preview_open = false
+preview_width = 300.0
+quick_search = true
+quick_search_bookmarks = true
+quick_search_keys = "alt-space"
+renderer = "auto"
+restore_session = true
+run_in_background = true
+search_index = true
+seasonal_decor = true
+select_on_hover = false
+select_previous_on_up = true
+shell_desktop_cover = false
+shell_hide_taskbar = true
+shell_own_switcher = true
+shell_taskbar_fully_hidden = false
+shell_tray_host = true
+shell_win_key = true
+show_checkboxes = false
+show_dot_files = true
+show_extensions = true
+show_flatten = false
+show_hidden = false
+show_libraries = false
+show_perf_info = false
+show_scrollbar = true
+show_statusbar = true
+show_system_files = false
+show_thumbnails = true
+show_toolbar = true
+sidebar_hidden = []
+sidebar_open = true
+sidebar_rail = false
+sidebar_tree = false
+sidebar_tree_follow = true
+sidebar_width = 232.0
+single_click = "never"
+smooth_scroll = true
+snip_autosave = false
+space_quicklook = true
+startup = "continue"
+startup_pages = []
+sync_layout = false
+text_percent = 112
+theme = "system"
+toolbar_extra = []
+toolbar_hidden = []
+transfer_progress = "statusbar"
+warn_extension_change = true
+web_search = "google"
+
+[columns]
+created = false
+extra_widths = [
+    130,
+    120,
+    150,
+]
+git = true
+git_author = false
+git_date = false
+git_hash = false
+git_message = false
+git_widths = [
+    240,
+    130,
+    140,
+    90,
+]
+kind = true
+modified = true
+name_width = 401
+size = true
+sync = true
+tags = true
+widths = [
+    150,
+    150,
+    150,
+    100,
+]
+
+[folder_aliases]
+
+[keybindings]
+
+[menu]
+compress = true
+copy_path = true
+create_shortcut = true
+open_in_new_tab = true
+open_in_new_window = true
+pin = true
+shelf = true
+shell_submenu = true
+tags = true
+terminal = true

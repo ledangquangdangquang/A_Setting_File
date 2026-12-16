@@ -1,0 +1,41 @@
+{
+  "defs": [
+    {
+      "id": 1,
+      "name": "Kırmızı",
+      "color": 16729402
+    },
+    {
+      "id": 2,
+      "name": "Turuncu",
+      "color": 16752394
+    },
+    {
+      "id": 3,
+      "name": "Sarı",
+      "color": 16766474
+    },
+    {
+      "id": 4,
+      "name": "Yeşil",
+      "color": 3199320
+    },
+    {
+      "id": 5,
+      "name": "Mavi",
+      "color": 689407
+    },
+    {
+      "id": 6,
+      "name": "Mor",
+      "color": 12540658
+    },
+    {
+      "id": 7,
+      "name": "Gri",
+      "color": 9342611
+    }
+  ],
+  "items": {},
+  "next_id": 8
+}
