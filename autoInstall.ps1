@@ -12,7 +12,7 @@ $ProgressPreference    = 'SilentlyContinue'   # Invoke-WebRequest is very slow w
 $RepoUrl   = 'https://github.com/ledangquangdangquang/A_Setting_File.git'
 $RepoPath  = Join-Path $env:USERPROFILE 'A_Setting_File'
 $ScoopDir  = if ($env:SCOOP) { $env:SCOOP } else { Join-Path $env:USERPROFILE 'scoop' }
-$Apps      = 'python', 'tree-sitter', 'starship', 'neovim', 'zen-browser', 'yazi', 'vcredist2022', 'snipaste', 'alacritty', 'nerd-fonts/FiraCode-NF'
+$Apps      = 'python', 'tree-sitter', 'starship', 'neovim', 'zen-browser', 'yazi', 'vcredist2022', 'snipaste', 'nerd-fonts/FiraCode-NF'
 $IdmUrl    = 'https://mirror2.internetdownloadmanager.com/idman642build42.exe'
 $UnikeyUrl = 'https://www.unikey.org/assets/release/unikey46RC2-230919-win64.zip'
 $UnikeyDir = Join-Path $env:USERPROFILE 'Tools\Unikey'
@@ -77,6 +77,11 @@ Optional 'Context menu entries' {
         $reg = "$ScoopDir\apps\$app\current\install-context.reg"
         if ($app -ne 'git' -and (Test-Path $reg)) { Exec { reg import $reg } }
     }
+}
+
+Optional 'Alacritty (winget)' {
+    if (Test-Path "$env:ProgramFiles\Alacritty\alacritty.exe") { return }
+    Exec { winget install --id Alacritty.Alacritty -e --silent --accept-source-agreements --accept-package-agreements }
 }
 
 # --- 3. Internet Download Manager ---
