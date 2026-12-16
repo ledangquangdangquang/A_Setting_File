@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "seeded": true,
+  "pins": [
+    {
+      "name": "rustyfiles",
+      "aumid": "velopack.rustyfiles",
+      "exe": "c:\\users\\admin\\appdata\\local\\rustyfiles\\current\\rustyfiles.exe",
+      "launch": {
+        "kind": "exe",
+        "path": "C:\\Users\\Admin\\AppData\\Local\\rustyfiles\\current\\rustyfiles.exe",
+        "args": ""
+      },
+      "icon": {
+        "kind": "file",
+        "path": "C:\\Users\\Admin\\AppData\\Local\\rustyfiles\\current\\rustyfiles.exe"
+      }
+    },
+    {
+      "name": "Firefox",
+      "aumid": "308046b0af4a39cb",
+      "exe": "c:\\program files\\mozilla firefox\\firefox.exe",
+      "launch": {
+        "kind": "exe",
+        "path": "C:\\Program Files\\Mozilla Firefox\\firefox.exe",
+        "args": ""
+      },
+      "icon": {
+        "kind": "file",
+        "path": "C:\\Program Files\\Mozilla Firefox\\firefox.exe"
+      }
+    },
+    {
+      "name": "Windows PowerShell",
+      "aumid": null,
+      "exe": "c:\\windows\\system32\\windowspowershell\\v1.0\\powershell.exe",
+      "launch": {
+        "kind": "exe",
+        "path": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+        "args": ""
+      },
+      "icon": {
+        "kind": "file",
+        "path": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe"
+      }
+    },
+    {
+      "name": "Simple Sticky Notes",
+      "aumid": null,
+      "exe": "c:\\program files (x86)\\simnet\\simple sticky notes\\ssn.exe",
+      "launch": {
+        "kind": "exe",
+        "path": "C:\\Program Files (x86)\\Simnet\\Simple Sticky Notes\\ssn.exe",
+        "args": ""
+      },
+      "icon": {
+        "kind": "file",
+        "path": "C:\\Program Files (x86)\\Simnet\\Simple Sticky Notes\\ssn.exe"
+      }
+    },
+    {
+      "name": "Taskmgr",
+      "aumid": null,
+      "exe": "c:\\windows\\system32\\taskmgr.exe",
+      "launch": {
+        "kind": "exe",
+        "path": "C:\\Windows\\System32\\Taskmgr.exe",
+        "args": ""
+      },
+      "icon": {
+        "kind": "resource",
+        "file": "C:\\Windows\\system32\\Taskmgr.exe",
+        "index": -30651
+      }
+    },
+    {
+      "name": "Alacritty",
+      "aumid": null,
+      "exe": "c:\\program files\\alacritty\\alacritty.exe",
+      "launch": {
+        "kind": "exe",
+        "path": "C:\\Program Files\\Alacritty\\alacritty.exe",
+        "args": ""
+      },
+      "icon": {
+        "kind": "file",
+        "path": "C:\\Program Files\\Alacritty\\alacritty.exe"
+      }
+    }
+  ]
+}

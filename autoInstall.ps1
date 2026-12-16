@@ -145,6 +145,11 @@ foreach ($src in $Deploy.Keys) {
     Copy-Item "$RepoPath\$src" $Deploy[$src] -Recurse -Force
     Log "  $src -> $($Deploy[$src])"
 }
+# RustyFiles dock pins hold absolute paths: point them at this user's profile.
+# WriteAllText writes UTF-8 without BOM (a BOM breaks the JSON parser).
+$pins = "$env:APPDATA\rustyfiles\dock-pins.json"
+$json = (Get-Content $pins -Raw) -replace 'C:\\\\Users\\\\Admin', ($env:USERPROFILE -replace '\\', '\\')
+[IO.File]::WriteAllText($pins, $json)
 
 # --- 7. Summary ---
 $summary = @($Deploy.Keys | ForEach-Object { "$_ -> $($Deploy[$_])" }) + "Unikey -> $UnikeyDir"

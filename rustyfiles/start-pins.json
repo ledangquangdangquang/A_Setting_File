@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "seeded": true,
+  "pins": [
+    {
+      "id": "velopack.rustyfiles",
+      "name": "rustyfiles"
+    },
+    {
+      "id": "308046B0AF4A39CB",
+      "name": "Firefox"
+    },
+    {
+      "id": "{7C5A40EF-A0FB-4BFC-874A-C0F2E0B9FA8E}\\Simnet\\Simple Sticky Notes\\ssn.exe",
+      "name": "Simple Sticky Notes"
+    }
+  ]
+}
