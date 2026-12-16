@@ -16,6 +16,7 @@ $Apps      = 'python', 'tree-sitter', 'starship', 'neovim', 'zen-browser', 'yazi
 $IdmUrl    = 'https://mirror2.internetdownloadmanager.com/idman642build42.exe'
 $UnikeyUrl = 'https://www.unikey.org/assets/release/unikey46RC2-230919-win64.zip'
 $UnikeyDir = Join-Path $env:USERPROFILE 'Tools\Unikey'
+$RustyUrl  = 'https://github.com/gelenmedya/rustyfiles/releases/latest/download/rustyfiles-win-Setup.exe'
 $ConfigDir = Join-Path $env:USERPROFILE '.config'
 $Deploy    = [ordered]@{                       # repo path -> destination folder
     'git-bash\.bashrc'                  = $env:USERPROFILE
@@ -82,6 +83,15 @@ Optional 'Context menu entries' {
 Optional 'Alacritty (winget)' {
     if (Test-Path "$env:ProgramFiles\Alacritty\alacritty.exe") { return }
     Exec { winget install --id Alacritty.Alacritty -e --silent --accept-source-agreements --accept-package-agreements }
+}
+
+Optional 'RustyFiles' {
+    if (Test-Path "$env:LOCALAPPDATA\rustyfiles\current\rustyfiles.exe") { return }
+    $setup = Join-Path $env:TEMP 'rustyfiles-setup.exe'
+    Invoke-WebRequest $RustyUrl -OutFile $setup -UseBasicParsing
+    $p = Start-Process $setup '--silent' -Wait -PassThru   # Velopack installer, per-user, no admin
+    Remove-Item $setup
+    if ($p.ExitCode) { throw "installer exit code $($p.ExitCode)" }
 }
 
 # --- 3. Internet Download Manager ---
